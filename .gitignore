@@ -1,0 +1,7 @@
+images_with_boxes/
+images_uploaded/
+__pychache__/
+.ipynb_checkpoints/
+*.jpg
+*.png
+*.jpeg
